@@ -23,7 +23,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,java,py,html,css,windows,linux,arch,vscode,neovim,vim,arduino,git,github" alt="My Skills" />
+    <img src="https://skills.syvixor.com/api/icons?i=assembly,c,cpp,java,python,html,css3,windows,linux,archlinux,fedora,neovim,vim,arduino,gitb&perline=15&radius=42" />
     
   </a>
 </p>
