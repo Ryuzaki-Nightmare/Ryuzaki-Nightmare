@@ -12,9 +12,9 @@
 * My best project so far is [Genux](https://github.com/Ryuzaki-Nightmare/Tapix)
 * 💻 I'm dev C,C++,Java,Python,Assembly x86_64.
 * 🌱 I'm exploring Linux environments.
-* ⚡ Fun fact: My favorite programming language is Assembly.
-* 👨‍💻 Current,my ide is nvim
-*  I'm XERJ contributor [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/Ryuzaki-Nightmare/badge.svg)](https://hub.xerj.org/contributors/Ryuzaki-Nightmare)
+* ⚡ Fun fact: My favorite programming language is C.
+* 👨‍💻 Current,my ide is [nvim](https://github.com/neovim/neovim).
+*  I'm XERJ contributor [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/Ryuzaki-Nightmare/badge.svg)](https://hub.xerj.org/contributors/Ryuzaki-Nightmare).
 <hr>
 
 ## 🛠️ My Skills & Tools
